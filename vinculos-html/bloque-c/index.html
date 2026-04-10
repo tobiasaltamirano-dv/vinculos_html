@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vínculos en imagenes</title>
+  </head>
+  <body>
+    <h1>Relativos o absolutos</h1>
+
+    <h2>NO vamos a utilizar la etiqueta a</h2>
+
+    <p>Vamos a utilizar</p>
+    <p>
+      Al trabajar con un vínculo absoluto, debemo especificar la misma URL/Link
+      que tiene en su fuente original
+    </p>
+    <p>
+      Pero, corremos el riesgo de que si eliminan esa imagen o modifican, en la
+      fuente original, el vínculo se rompa
+    </p>
+    <img
+      src="https://www.anipedia.net/imagenes/que-comen-los-perros.jpg"
+      alt="Imagen de un perro"
+    />
+
+    <h2>Vínculos relativos</h2>
+
+    <p>Esta imagen no se verá, ya que la ruta esta mal</p>
+    <img src="perro-pequeño.jpg" alt="Imagen de un perro" />
+
+    <p>Esta si funciona</p>
+    <p>Tenemos que respetar los nombres y las extensiones de las imágenes</p>
+    <img src="./images/perro-pequeño.jpg" alt="Imagen de un perro" />
+  </body>
+</html>
